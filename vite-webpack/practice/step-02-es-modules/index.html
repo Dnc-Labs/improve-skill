@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Step 02 — Native ES Modules</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; }
+    .row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #eee; }
+    #total { font-weight: 700; font-size: 18px; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Giỏ hàng</h1>
+  <div id="cart"></div>
+  <div id="total"></div>
+  <button id="again">Render lại</button>
+
+  <!-- CHỈ MỘT DÒNG. Không còn thứ tự để mà sắp sai. -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Step 01 — Không có bundler</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; }
+    .row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #eee; }
+    #total { font-weight: 700; font-size: 18px; margin-top: 12px; }
+    .err { color: #b00; font-family: monospace; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>Giỏ hàng</h1>
+  <div id="cart"></div>
+  <div id="total"></div>
+  <button id="again">Render lại</button>
+  <p class="err" id="err"></p>
+
+  <!-- CHÚ Ý: thứ tự 3 dòng dưới đây là thứ QUYẾT ĐỊNH app chạy hay chết -->
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Step 04 — Vite</title>
+</head>
+<body>
+  <h1>Giỏ hàng</h1>
+  <div id="cart"></div>
+  <div id="total"></div>
+  <button id="again">Render lại</button>
+
+  <!-- SỬA #1: Vite lấy index.html làm ENTRY, nên thẻ script phải do TA viết.
+       Webpack thì ngược lại: entry là app.js, HtmlWebpackPlugin tự chèn thẻ này. -->
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

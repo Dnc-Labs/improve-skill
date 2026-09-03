@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+**/node_modules/**
+
+# Build output (sinh lại được bằng npm run build)
+dist/
+dist-webpack/
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Fixture benchmark tự sinh — tái tạo bằng: node gen.mjs 40 200
+vite-webpack/practice/benchmark/src/

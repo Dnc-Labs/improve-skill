@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; max-width: 680px; margin: 40px auto; }
+.hint { color: #666; }
+button { padding: 8px 16px; font-size: 15px; cursor: pointer; }
+.row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; }
+#err { color: #b00; white-space: pre-wrap; background: #fff5f5; padding: 12px; border-radius: 6px; }
+.ok { color: #060; font-weight: 600; }

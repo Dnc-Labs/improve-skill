@@ -49,3 +49,5 @@ Tiếng Việt, giữ nguyên **keyword tiếng Anh** (technical term không d�
 | # | Khái niệm | Folder | Trạng thái | Ngày |
 |---|-----------|--------|------------|------|
 | 1 | **Vite & Webpack** — bundler thực sự là gì | [vite-webpack/](vite-webpack/) | ✅ Hoàn thành | 2026-09-03 |
+| 2 | **Nginx** — reverse proxy, load balancing, triển khai | [nginx/](nginx/) | ✅ Hoàn thành | 2026-09-03 |
+| 3 | **Docker** — nền tảng, đóng gói app, docker-compose | [docker/](docker/) | 🔜 Sắp học (3 buổi) | — |

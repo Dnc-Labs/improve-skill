@@ -14,3 +14,10 @@ Thumbs.db
 
 # Fixture benchmark tự sinh — tái tạo bằng: node gen.mjs 40 200
 vite-webpack/practice/benchmark/src/
+
+# Log do nginx sinh ra khi chạy lab
+nginx/practice/*/logs/
+*.log
+
+# Bản sao lưu config
+*.conf.bak

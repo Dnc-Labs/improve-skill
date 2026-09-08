@@ -51,3 +51,4 @@ Tiếng Việt, giữ nguyên **keyword tiếng Anh** (technical term không d�
 | 1 | **Vite & Webpack** — bundler thực sự là gì | [vite-webpack/](vite-webpack/) | ✅ Hoàn thành | 2026-09-03 |
 | 2 | **Nginx** — reverse proxy, load balancing, triển khai | [nginx/](nginx/) | ✅ Hoàn thành | 2026-09-03 |
 | 3 | **Docker** — nền tảng, đóng gói app, docker-compose | [docker/](docker/) | 🔵 Đang học — bài 1.1/1.6 xong | 2026-09-07 |
+| 4 | **WebSocket** — realtime, handshake & frame, đẩy notification | [websocket/](websocket/) | 🔵 Đang học — bài 1.1 xong, đang bài 1.2 | 2026-09-08 |

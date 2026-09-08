@@ -1,0 +1,6 @@
+{
+  "name": "step-01-polling-vs-websocket",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": { "ws": "^8.18.0" }
+}

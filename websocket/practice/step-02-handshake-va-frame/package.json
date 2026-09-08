@@ -1,0 +1,6 @@
+{
+  "name": "step-02-handshake-va-frame",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": { "ws": "^8.18.0" }
+}

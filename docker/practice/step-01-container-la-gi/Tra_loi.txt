@@ -1,0 +1,26 @@
+Bài 1:
+    Q1. PID của sleep 600 nhìn từ trong container là 1, trong host là 28216
+    Q2. chỉ có 1 process đang chạy thôi, vì theo tôi hiểu container chỉ là process
+        bình thường chạy trên kernel của máy host, nên process chạy trong docker chính là
+        process chạy trên host
+    Q3. Tôi chưa hiểu câu hỏi và cũng chưa hiểu lệnh thứ 3 đang làm gì 
+Bài 2:
+    Q4: Hai lệnh hostname cho kết quả khác nhau, do lệnh đầu sẽ lấy hostname của container đó, còn lệnh thứ 2 dùng hostname của máy luôn
+    Q5: Kết quả không giống lần trước, nguyên nhân là do lệnh này lại tạo ra một container mới, nên hostname cũng sẽ thay đổi
+    Q6: Theo như bạn giải thích lúc nãy thì tôi đang hiểu là docker đang chạy một container có hệ điều hành ubuntu trong một VM là WSL nhỉ.
+
+Bài 3:
+    Q7: uname -r là đang in ra kernel của, thì bản chất container vẫn đang chạy trên kernel WSL nên chúng sẽ giống nhau
+    Q8: Tôi nghĩ là image chỉ chứa cách tổ chức (phân bố file, cấu trúc lệnh cli, ...), còn hoạt động vẫn dựa trên kernel của máy đang chạy
+Bài 4:
+    Q9: memory.max: 104857600,  free: 7822
+    Q10: 137, tôi chưa biết ý nghĩa là gì
+    Q11: Tôi cũng chưa rõ điều gì sẽ xảy ra và tại sao lại xảy ra
+Bài 5:
+    Q12:
+    A -> 137  -> KILLED -> Tôi nghĩ là bị hết dung lượng
+    B -> 137 OOM=false -> user đã tắt nó vì dùng stop bt2
+    C -> 2 
+    Q13: n là signal, 9 là Giết ngay lập tức (kill), 15 êu cầu dừng nhẹ nhàng (terminate)
+    Q14: 143 là yêu cầu dừng ứng dụng, còn 137 là bị bắt buộc dừng do hết RAM
+    Q15: Nếu Container Spring Boot bị exited 137 thì do hết ram, cấp thêm ram cho nó.

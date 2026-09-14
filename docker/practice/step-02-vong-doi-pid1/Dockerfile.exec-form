@@ -1,0 +1,5 @@
+# ✅ EXEC form -> java LA PID 1
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY app/App.class .
+CMD ["java", "App"]

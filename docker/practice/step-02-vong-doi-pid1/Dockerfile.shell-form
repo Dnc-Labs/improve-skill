@@ -1,0 +1,5 @@
+# ❌ SHELL form -> PID 1 la /bin/sh, java chi la con
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY app/App.class .
+CMD java App

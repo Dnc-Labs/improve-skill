@@ -1,0 +1,39 @@
+1. lệnh RUN npm install --omit=dev tạo ra layer lớn nhất, 22.2MB
+2. Có 5 layer 0B, chúng đến từ các câu lệnh: CMD, ENTRYPOINT, ENV, vì đây chủ yếu 
+là các lệnh khai báo, không liên quan gì đến thực thi.
+3. Tôi nghĩ nó có thể đến từ các layer con thuộc một layer nào đó, ví dụ FROM node:22-slim thì trong 
+node:22-slim sẽ có layer của nó, tôi đoán vậy
+4. docker images báo mỗi images là 353MB, cộng lại là 706MB
+5. SHARE_SIZE là 326.6MB, còn UNIQUQ_SIZE là 26MB, thực tss 2 image này tốn 378.6 MB
+6. Tôi nghĩ sự chênh lệch đến từ những layer khác 3 câu lệnh này FROM node:22-slim
+WORKDIR /app. , RUN npm install --omit=dev,  326.6 là phần chung của 3 câu lệnh này.
+7. thời gian build lại của lab-sai: 4.756331, lab-dung: 1.0277566, chênh lệch 4 lần.
+8. 
+Bước                Dockerfile.sai          Dockerfile.dung
+WORKDIR /app        CACHED                  CACHED
+COPY ...            x                       CACHED
+RUN npm install     x                       CACHED
+COPY src ./src      _                       x
+9. tại vì trong docker file này đang dồn nội dung cả source trong 1 lệnh COPY,
+nên khi nội dung trong source thay đổi bất kể ở đâu thì sẽ chạy lại layer này,
+sau đó sẽ phải chạy lại các layer dưới.
+
+10. 
+Sửa: src/index.js thì sẽ hỏng các layer COPY src hoặc COPY .. trở đi 
+Thêm một dependency vào package.json hỏng các layer COPY package.json . hoặc COPY . . trở đi 
+Đổi FROM node:22-slim → node:22-alpine -> hỏng từ đầu
+Thêm dòng ENV TZ=Asia/Ho_Chi_Minh ngay sau FROM hỏng các layer từ sau dòng này.
+Đổi comment # abc thành # xyz ở giữa Dockerfile tôi nghĩ không đổi.
+11. Tôi chưa biết, hãy giải thích cho tôi.
+12. 
+Lỗi do dòng COPY . . 
+SỬA : 
+    FROM eclipse-temurin:21-jdk
+    WORKDIR /app
+    COPY pom.xml .
+    RUN mvn clean package -DskipTests
+    COPY ./src/main/java/ .
+    CMD ["java", "-jar", "target/app.jar"]
+13. docker diff w1 tôi ko thấy in ra gì, tôi cũng chưa rõ nghĩa các chữ cái kia 
+14. w2 thì thấy không đọc được data.txt.
+15. Không đọc lại được.

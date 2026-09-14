@@ -26,13 +26,15 @@
 | Bài | Tên | Lý thuyết | Thực hành | Xong |
 |-----|-----|-----------|-----------|------|
 | 1.1 | **Container là gì** — namespace, cgroup, kernel dùng chung | [theory/01-container-la-gi.md](theory/01-container-la-gi.md) | [practice/step-01-container-la-gi/](practice/step-01-container-la-gi/) | ✅ 11/15 |
-| 1.2 | **Vòng đời & PID 1** — vì sao container tự chết | — | — | ⬜ |
-| 1.3 | **Image & layer** — union filesystem, cache, `docker history` | — | — | ⬜ |
+| 1.2 | **Vòng đời & PID 1** — signal, zombie, CMD vs ENTRYPOINT | [theory/02-vong-doi-pid1.md](theory/02-vong-doi-pid1.md) | [practice/step-02-vong-doi-pid1/](practice/step-02-vong-doi-pid1/) | ✅ |
+| 1.3 | **Image & layer** — union filesystem, cache, `docker history` | [theory/03-image-layer.md](theory/03-image-layer.md) | [practice/step-03-image-layer/](practice/step-03-image-layer/) | ✅ 12/15 |
 | 1.4 | **Volume & bind mount** — dữ liệu sống ở đâu, mất khi nào | — | — | ⬜ |
 | 1.5 | **Network** — container gọi nhau thế nào, `host.docker.internal` | — | — | ⬜ |
 | 1.6 | **Dockerfile đầu tiên** + `logs` / `exec` / `inspect` / `prune` | — | — | ⬜ |
 
-**Bản ghi buổi học:** 📄 [docs/session-2026-09-07.md](docs/session-2026-09-07.md) — nguyên văn, kèm phụ lục 20 số liệu đo được.
+**Bản ghi buổi học:**
+- 📄 [docs/session-2026-09-07.md](docs/session-2026-09-07.md) — bài 1.1, phụ lục 20 số liệu
+- 📄 [docs/session-2026-09-10.md](docs/session-2026-09-10.md) — bài 1.2 + 1.3, phụ lục 25 số liệu
 
 ### BUỔI 2 — Đóng gói ứng dụng thật
 Dockerfile cho Spring Boot · Dockerfile cho React/Vite · multi-stage build ·

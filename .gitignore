@@ -21,3 +21,6 @@ nginx/practice/*/logs/
 
 # Bản sao lưu config
 *.conf.bak
+
+# Java build artifacts
+*.class

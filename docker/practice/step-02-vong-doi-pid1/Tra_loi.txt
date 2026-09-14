@@ -1,0 +1,14 @@
+Bài 1: PID 1 sẽ là
++) sh
++) ps -ef
+
+Q1. Hai lệnh sẽ tạo ra các PID khác nhau,
+với lệnh docker run -d --name t1 ubuntu:24.04 sh -c 'sleep 600' thì sleep 600 có PID là 7
+còn với lệnh kia thì sleep 600 có pid là 1
+Q2: t1: mất 0s sẽ exit còn t2 thì mất hơn 10.3442171, tôi nghĩ là do PID 1 nhận được lệnh sleep 600 nên nó sẽ chờ đúng 600s để tắt.
+Q3: Tôi chưa hiểu sao t2 lại nhanh, tôi thấy t1 tắt luôn mà, sự khác biệt chắc nằm ở chữ exec, nó thay thế sh bằng lệnh một process để chạy lệnh sleep 600
+
+Q4: CMD của image đã bị thay thế bằng "xin chao";
+Q5: Nếu image dùng ENTRYPOINT ["echo"] thay vì CMD thì câu lệnh sẽ in ra tương tự
+Q6: Tôi nghĩ là sai ở phần "$APP_HOME/app.jar" vì nếu viết CMD như này sẽ chạy ở 1 process khác, không phải process của container nên sẽ không lấy được biến của ENV
+Q7: Tôi chưa biết, hãy phân tích cho tôi hiểu nhé

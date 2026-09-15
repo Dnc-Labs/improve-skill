@@ -24,3 +24,7 @@ nginx/practice/*/logs/
 
 # Java build artifacts
 *.class
+
+# Thu muc rac sinh ra khi lam bai tap Docker
+docker/practice/**/thumuc-trong/
+docker/practice/**/perftest/

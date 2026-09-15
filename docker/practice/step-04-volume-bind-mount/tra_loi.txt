@@ -1,0 +1,63 @@
+Q1. V2 có đọc được file do v1 tạo ra, so với việc container không
+thấy dữ liệu của nhau thì do ở đây chúng ta đã chỉ ra volumn - nơi
+để lưu trữ dữ liệu thuộc vể docker chứ không phải container nên
+khôn bị mất khi xóa container, volumn này chúng ta có thể dùng
+để mount cho các container khác cũng được
+
+Q2. Mountpoint trong docker volume inspect trỏ tới vị trí ổ đĩa nhưng
+thuộc về máy ảo WSL, không mở được bằng windown vì nó đang thuộc 1 máy ảo khác
+
+Q3. dulieu vẫn còn, điều đó cho thấy vòng đời của một volumn không
+liên quan gì đến container, nó chỉ là một nơi lưu trữ dữ liệu mà
+có thể gắn cho bất kỳ container nào
+
+Q4. không cần restart container mà nội dung vẫn thay đổi, điều này do chúng ta đã chỉ luôn file nôi
+dung hiện tại trên máy cho container và sẽ ghi đè nội dung file của container, khi chúng ta truy cập 1 file của container 
+thì sẽ thấy nội dung của file trên máy tính
+
+Q5.
+Lỗi : "can't create /usr/share/nginx/html/moi.txt: Read-only file system", chữ :ro trong lệnh run đã quy định file này sẽ là read only
+
+Q6.
+Không in ra gì liên quan tới /usr/share/nginx/html, bời vì bind mount không nằm trong layer ghi
+
+Q7.
+Lệnh 1 liệt kê ra :
+    node_modules
+    package-lock.json
+    package.json
+    src
+Lệnh 2 liệt kê ra :
+    total 4
+    drwxrwxrwx 1 root root 4096 Sep 15 07:53 .
+    drwxr-xr-x 1 root root 4096 Sep 15 07:53 ..
+
+node_modules vẫn còn những chỉ là sẽ không được nhìn thấy hay truy cập nữa vì giờ sẽ chỉ thấy các file trong thư mục trong thôi
+
+
+Q8.Docker đã chép nội dung từ image vào volume,  trong khi bind mount lại không chép gì cả, sẽ hiện thị những gì mà thư mục mount đã có
+
+Q9. Tại vì chúng ta đang bind mount thưc mục hiện tại nên sẽ ghi lên trên những file có sẵn khi build image nên node_modules không thể truy cập được
+, chúng ta có thể sửa lại bằng cách volume rỗng hoặc bind mount một đúng source code cả nodo_modules vào .
+Nhưng tôi thấy có 1 vấn đề đó là node:22-slim này chúng ta đâu có build đâu nhỉ, bạn có đang nhầm images nào không
+
+Q10.
+
+Tình huống                                          Chọn gì                 Vì sao
+Dữ liệu Postgres trong production                   volume                  Tránh ảnh hưởng file khi phải convert từ máy vào docker 
+Sửa code React, muốn hot reload                     Bind mount              Trỏ luôn vào file để tránh chạy lại container 
+File nginx.conf từ repo hạ tầng                     volume                  Vì file này ít thay đổi, không sợ bị mất
+Thư mục cache tạm, mất cũng không sao, cần nhanh	Bind mount              Vì mấy cũng không sao
+Upload của user trên server thật                    Bind mount              vì chúng ta có thể kiểm soát được những gì mà user upload lên 
+
+Q11.
+Tại vì nó liên quan đến việc đọc ghi file, Postgres không ghi được vào file bên ngoài
+Database phụ thuộc vào fsync và file locking hoạt động đúng. Qua lớp dịch của Docker Desktop (hoặc NFS, hoặc ổ mạng), những thứ này không đảm bảo.
+
+Q12. chênh nhau (0.9 / 0.06 = 15) do các file nằm ở các vị trí khác nhau, volume thì nằm trong wsl luôn, còn bind mount thì nằm ở máy windown, nên sẽ phải mất một bước trung gian mỗi khi đọc ghi 
+
+Q13. Nên để ở volume, để nó nhanh hơn và không phải lo bind mount có thể ghi đè.
+
+Q14. Có 3 volume tên là chuỗi hex dài, chúng được tạo ra mỗi khi chay container, do docker tạo ra, bởi vì khi chạy container chúng ta không chỉ định tên volume nên nó sẽ bị random.
+
+Q15. Sẽ xóa những volume mà không được tham chiếu bởi container nào, lệnh này nguy hiểm hơn vì nó sẽ làm mất data vĩnh viễn còn lệnh kia thì không

@@ -1,0 +1,57 @@
+1. Ping theo tên thì đang bị lỗi : "ping: bad address 'n2'". Ping theo IP thì lại ping được 
+
+2. 2 container này hoàn toàn thông nhau về mạng, thứ thiếu ở đây là chúng không có DNS cho từng container 
+nên khi dùng tên chúng không thể biết nó đnag ở đâu.
+
+3. Sau mỗi lần container restart, chúng sẽ thay đổi IP
+vì thế chúng ta sẽ lại bị lỗi trong các config giao tiếp nhau nếu dùng IP 
+
+4. Lần này ping theo tên thì đã được rồi.
+nslookup m2 trả về:
+    Server:         127.0.0.11
+    Address:        127.0.0.11:53
+
+    Non-authoritative answer:
+
+    Non-authoritative answer:
+    Name:   m2
+    Address: 172.19.0.3
+
+5. Docker đã tạo sẵn một DNS server nội bộ cho mạng tạo ra, và phân giải tên container -> IP, đây là điều mà bridge không có.
+
+6. Không cân phải sửa lại nữa, vì chúng đang nằm trogn cùng 1 mạng, được DNS phân giải theo tên container rồi.
+
+7. 
+    Gọi từ đâu	            Địa chỉ	                    Kết quả
+    container caller	    http://web:80	            Gọi được  
+    container caller	    http://web:8080	            Không gọi được
+    máy host	            http://localhost:8080	    Gọi được 
+    máy host	            http://localhost:80	        Không gọi được
+
+8.
+quy tắc đó là container thì sẽ gọi nhau bằng cổng của container, còn host muốn gọi vào container thì cần container expose port ra để gọi vào.
+
+9. 
+-p 8080:80 thì 8080 là host, 80 là container, mẹo không nhầm là ngoài:trong, host:container
+
+10.
+Lỗi đầu tiên là localhost: đang chỉ tới container của spring boot (tôi thấy chỉ có 1 lỗi này thôi)
+sửa lại: jdbc:postgresql://db:5432/mydb
+
+11. localhost bên trong container trỏ về chính container đó. nên lệnh 1 không chạy được do localhost đang chạy không phải localhost của container web. 
+
+12. host.docker.internal phân giải ra IP của máy host, nó dùng để làm đường vòng khi muốn gọi server đang chạy trên host từ 1 container
+
+13. container cần gọi thứ đang chạy trực tiếp trên máy bạn — database cài sẵn trên Windows, API đang debug trong IntelliJ, localhost:3000 của Vite dev server.
+
+14. a1 không gọi được b1, sau khi connect thì gọi được.
+
+15. Sau khi connect a1 có 2 IP, điều này cho biết 1 container có thể tham gia vào được nhiều mạng 
+
+16. Không, cần có 2 mạng, 1 mạng cho Nginx, 1 mạng cho db, api tham gia vào 2 mạng này.
+
+17. Container có chạy, cột port không hiện gì.
+
+18. curl http://localhost:80 từ Windows không tới được, nhưng từ container khác chạy --network host thì tới được.
+
+19. --network host bind vào mạng của máy mà chạy docker,trên windown là wsl còn trên linux chạy tôi vì nó không cần máy ảo để chạy docker

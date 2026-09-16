@@ -29,7 +29,7 @@
 | 1.2 | **Vòng đời & PID 1** — signal, zombie, CMD vs ENTRYPOINT | [theory/02-vong-doi-pid1.md](theory/02-vong-doi-pid1.md) | [practice/step-02-vong-doi-pid1/](practice/step-02-vong-doi-pid1/) | ✅ |
 | 1.3 | **Image & layer** — union filesystem, cache, `docker history` | [theory/03-image-layer.md](theory/03-image-layer.md) | [practice/step-03-image-layer/](practice/step-03-image-layer/) | ✅ 12/15 |
 | 1.4 | **Volume & bind mount** — dữ liệu sống ở đâu, mất khi nào | [theory/04-volume-bind-mount.md](theory/04-volume-bind-mount.md) | [practice/step-04-volume-bind-mount/](practice/step-04-volume-bind-mount/) | ✅ 11/15 |
-| 1.5 | **Network** — container gọi nhau thế nào, `host.docker.internal` | — | — | ⬜ |
+| 1.5 | **Network** — DNS nội bộ, cổng, cô lập, `host.docker.internal` | [theory/05-network.md](theory/05-network.md) | [practice/step-05-network/](practice/step-05-network/) | ✅ 16/19 |
 | 1.6 | **Dockerfile đầu tiên** + `logs` / `exec` / `inspect` / `prune` | — | — | ⬜ |
 
 **Bản ghi buổi học:**

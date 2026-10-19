@@ -1,0 +1,29 @@
+Q1. docker logs in ra ra STDOUT 1, ra STDOUT 2, ra STDOUT 3
+Q2. file chứa các dòng: ra FILE 1, ra FILE 2, ra FILE 3 
+Q3. App chạy trong container sẽ ghi log ra file và ra docker log.
+Ko nên ghi log ra file như thói quen trên server bởi vì những log này không không được hiện thị ra docker logs.
+
+Q4. access.log và error.log thực chất là là log của luồng in và lỗi (/dev/stdout, /dev/stderr)
+Q5. Bị treo có có gì hiển thị ra, bởi vì chúng ta đang cat ra một đầu ghi của pipe, trong khi container này không ghi gì trong lúc chạy 
+Q6. docker logs ng1 có thấy request từ curl
+Q7. Tôi chưa rõ nguyên nhân tại sao
+
+Q8. Có nhỉn thấy, biến do PID 1 không nhìn thấy. Điều nay do biến đầu thuộc bash sh, còn biến thứ 2 thuộc phạm vi PID 1 nên bash sh không nhìn thấy.
+
+Q9. exec thực hiện trên container đã dừng sẽ báo lỗi là container đó đang không chạy (is not running)
+chúng ta có thể dùng docker ps để kiểm tra container đang hoạt động
+
+Q10.
+Lênh trên báo lỗi "OCI runtime exec failed: exec failed: unable to start container process: exec: "ps": executable file not found in $PATH"
+node:22-slim thiếu thứ cơ bản như ps do đây là 1 image nhẹ, được tạo ra để đáp ưng các yêu cầu cơ bản về môi trường note, bỏ qua một số process hay tính năng để giảm 
+dung lượng.
+
+Q11. Tôi chưa trả lời được, hãy giúp tôi.
+
+Q12. Tôi chưa trả lời được, hãy giúp tôi.
+
+Q13. Những gì ít thay đổi sẽ được đặt lên trước nên package.json sẽ đặt lên trước, sau đó chạy RUN npm install tại vì tránh việc thay đổi code lại chạy lại npm install.
+
+Q14. Nếu xóa đi thì khi chạy sẽ lại cho node_modules vào images làm cho images nặng mà lại không cần thiết.
+
+Q15. 

@@ -318,3 +318,37 @@ CMD ["java", "-jar", "target/app.jar"]
 5. **Cache hỏng ở một layer → mọi layer trên nó hỏng theo.**
 6. **Ổn định đặt dưới, hay đổi đặt trên.** Đây là toàn bộ nghệ thuật viết Dockerfile nhanh.
 7. **Lệnh phụ thuộc nhau phải nằm chung một `RUN`** (`apt-get update && install && rm`).
+
+---
+
+## 9. ⚠️ Bổ sung (2026-10-19) — `.dockerignore` quan trọng khi nào
+
+Bài khảo sát đầu khoá đo được `62.93MB → 82B` khi thêm `.dockerignore`.
+Số đó **đúng**, nhưng chỉ đúng cho Dockerfile dùng `COPY . .`. Kiểm lại cả hai trường hợp:
+
+```
+Dockerfile dùng  COPY . .
+  KHÔNG .dockerignore : transferring context: 41.95MB  (2.7s)
+  CÓ    .dockerignore : transferring context:    163B
+
+Dockerfile dùng  COPY package.json .  +  COPY src ./src
+  KHÔNG .dockerignore : transferring context: 88B
+  CÓ    .dockerignore : transferring context: 88B        <- GIỐNG HỆT
+```
+
+Và `node_modules` giả 40MB **không hề lọt vào image** ở trường hợp sau:
+
+```
+$ docker run --rm lab:khong ls /app
+  package-lock.json  package.json  src
+```
+
+> **BuildKit chỉ gửi những file mà Dockerfile thực sự tham chiếu.**
+> `.dockerignore` quan trọng khi bạn `COPY . .`. Nếu Dockerfile chỉ COPY đúng
+> đường dẫn cần, BuildKit đã tự lọc rồi.
+>
+> **Vẫn nên giữ `.dockerignore`** — như lớp bảo hiểm. Ngày nào đó ai đó thêm
+> `COPY . .`, nó cứu bạn khỏi việc đẩy `.git` và `.env` vào image.
+
+*(Phát hiện khi chấm bài 1.6 Q14 — đề bài gốc của mentor đặt sai giả định.
+Chi tiết: [practice/step-06-dockerfile-toolbox/DAP-AN.md](../practice/step-06-dockerfile-toolbox/DAP-AN.md))*

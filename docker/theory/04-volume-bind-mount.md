@@ -285,7 +285,8 @@ Mỗi lần `docker run` là một volume mới. Xoá container **không** xoá 
 
 ```powershell
 docker volume ls -f dangling=true    # volume không container nào dùng
-docker volume prune                  # xoá tất cả chúng
+docker volume prune                  # CHỈ xoá volume VÔ DANH không dùng
+docker volume prune -a               # xoá cả volume CÓ TÊN không dùng  <- nguy hiểm hơn nhiều
 ```
 
 ⚠️ **`docker volume prune` nguy hiểm hơn `docker container prune` rất nhiều.**
@@ -293,6 +294,19 @@ docker volume prune                  # xoá tất cả chúng
 Container xoá đi thì `docker run` lại là có. **Volume xoá đi là mất dữ liệu vĩnh viễn.**
 Và `dangling` chỉ có nghĩa là *không container nào đang dùng* — database production
 vừa dừng để bảo trì **cũng là dangling**.
+
+⚠️ **Đính chính (2026-09-16, kiểm lại trên Docker 29.5.2):** `docker volume prune` **không**
+xoá mọi volume không dùng như bản đầu của bài này nói. Mặc định nó **chỉ xoá volume VÔ DANH**;
+volume **CÓ TÊN** (thứ bạn tự đặt tên cho database) chỉ bị xoá khi thêm cờ `-a`.
+
+```
+$ docker volume prune --help
+  -a, --all    Remove all unused volumes, not just anonymous ones
+```
+
+Đó là thay đổi so với Docker đời cũ — tài liệu và bài blog trên mạng phần lớn còn viết theo
+hành vi cũ. **Nhưng đừng dựa vào đó để chủ quan:** `docker volume prune -a` vẫn xoá sạch
+volume database của bạn, và nhiều script dọn dẹp CI viết sẵn cờ `-a`.
 
 > Quy tắc: luôn `docker volume ls -f dangling=true` để **XEM** trước, rồi mới quyết định.
 > Đừng bao giờ gõ `docker volume prune` trên production theo phản xạ.
@@ -308,4 +322,5 @@ vừa dừng để bảo trì **cũng là dangling**.
 5. **Bind mount trên Windows chậm ~30 lần** (sau khi trừ chi phí khởi động).
    `node_modules`/`.m2` để volume, source code để bind mount.
 6. **Dữ liệu database luôn dùng volume** — vì UID và vì `fsync`.
-7. **`docker volume prune` xoá vĩnh viễn.** Xem bằng `-f dangling=true` trước.
+7. **`docker volume prune` xoá vĩnh viễn.** Mặc định chỉ xoá volume **vô danh**;
+   `-a` mới xoá cả volume **có tên**. Xem bằng `-f dangling=true` trước.

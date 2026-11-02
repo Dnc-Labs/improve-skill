@@ -28,3 +28,8 @@ nginx/practice/*/logs/
 # Thu muc rac sinh ra khi lam bai tap Docker
 docker/practice/**/thumuc-trong/
 docker/practice/**/perftest/
+
+# Du an that dung de thuc hanh deploy — la GIT REPO RIENG
+# (github.com/Dnc-Labs/my-project). Khong nhung vao repo hoc nay;
+# moi thay doi Docker cua no duoc commit trong chinh repo do.
+docker/practice/step-07-spring-boot/real_project/

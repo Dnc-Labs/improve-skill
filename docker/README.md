@@ -1,6 +1,6 @@
 # Docker — học lại từ số 0
 
-**Bắt đầu:** 2026-09-07 · **Trạng thái:** 🔵 Đang học · **Giả định:** học viên chưa biết gì về Docker
+**Bắt đầu:** 2026-09-07 · **Trạng thái:** 🔵 Đang học — hết buổi 1, buổi 2 và 3 gần xong · **Giả định:** học viên chưa biết gì về Docker
 
 > Học viên đã từng *chạy* container nhưng chưa hiểu cơ chế, và chưa từng viết
 > `Dockerfile` / `docker-compose` để build sản phẩm thật.
@@ -37,13 +37,32 @@
 - 📄 [docs/session-2026-09-10.md](docs/session-2026-09-10.md) — bài 1.2 + 1.3, phụ lục 25 số liệu
 - 📄 [docs/session-2026-09-15.md](docs/session-2026-09-15.md) — bài 1.4 + 1.5 + 1.6, phụ lục 29 số liệu, **tổng kết buổi 1**
 
-### BUỔI 2 — Đóng gói ứng dụng thật
-Dockerfile cho Spring Boot · Dockerfile cho React/Vite · multi-stage build ·
-tối ưu layer cache · `.dockerignore` · non-root user · alpine vs slim vs distroless
+### BUỔI 2 — Đóng gói ứng dụng thật 🟢 GẦN XONG
 
-### BUỔI 3 — Nhiều container phối hợp
-`docker compose` · Spring Boot + Postgres + Redis + nginx ·
-env & secret · `depends_on` + `healthcheck` · volume cho database · debug mạng
+> Từ đây học **trên dự án thật** của học viên (Spring Boot + React), không dùng bài mô phỏng.
+> Dự án nằm ở `practice/step-07-spring-boot/real_project/` — là **repo git riêng**, không nhúng vào repo này.
+
+| Nội dung | Xong |
+|---|---|
+| Dockerfile cho Spring Boot · multi-stage · layer cache · `.dockerignore` · non-root | ✅ 644MB → **453MB** |
+| Dockerfile cho React/Vite + nginx · SPA fallback · biến môi trường build-time | ✅ **103MB** |
+| alpine vs slim vs distroless | ❌ chưa so sánh |
+
+### BUỔI 3 — Nhiều container phối hợp 🟢 GẦN XONG
+
+| Nội dung | Xong |
+|---|---|
+| `docker compose` · `depends_on` + `healthcheck` · volume cho database · debug mạng | ✅ `docker-compose.app.yml` |
+| env & secret | ❌ chưa |
+
+### BUỔI 4 — Đưa lên AWS 🔵 KẾ TIẾP
+
+Secret & giới hạn tài nguyên (`.env`, `env_file`, `docker history`, `-XX:MaxRAMPercentage`,
+`deploy.resources.limits`, `restart:`, xoay vòng log) · registry (`tag`/`push`/`pull`,
+Docker Hub vs ECR, `buildx --platform`) · deploy EC2 Free Tier
+
+**Bản ghi buổi học:**
+- 📄 [docs/session-2026-10-19.md](docs/session-2026-10-19.md) — buổi 2 + 3 trên dự án thật, Q1–Q23, **5 lần mentor sai**
 
 ---
 

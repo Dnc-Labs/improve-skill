@@ -1,6 +1,6 @@
 # Docker — học lại từ số 0
 
-**Bắt đầu:** 2026-09-07 · **Trạng thái:** 🔵 Đang học — hết buổi 1, buổi 2 và 3 gần xong · **Giả định:** học viên chưa biết gì về Docker
+**Bắt đầu:** 2026-09-07 · **Trạng thái:** 🟡 Đang học — xong buổi 1–4, **chặn ở deploy AWS** (hết free tier) · **Giả định:** học viên chưa biết gì về Docker
 
 > Học viên đã từng *chạy* container nhưng chưa hiểu cơ chế, và chưa từng viết
 > `Dockerfile` / `docker-compose` để build sản phẩm thật.
@@ -55,14 +55,29 @@
 | `docker compose` · `depends_on` + `healthcheck` · volume cho database · debug mạng | ✅ `docker-compose.app.yml` |
 | env & secret | ❌ chưa |
 
-### BUỔI 4 — Đưa lên AWS 🔵 KẾ TIẾP
+### BUỔI 4 — Secret, tài nguyên, registry 🟡 DỪNG GIỮA CHỪNG
 
-Secret & giới hạn tài nguyên (`.env`, `env_file`, `docker history`, `-XX:MaxRAMPercentage`,
-`deploy.resources.limits`, `restart:`, xoay vòng log) · registry (`tag`/`push`/`pull`,
-Docker Hub vs ECR, `buildx --platform`) · deploy EC2 Free Tier
+| Nội dung | Xong |
+|---|---|
+| Secret: `.env` · `env_file` vs `environment` vs `.env` · `${VAR:?}` · `docker history` rò rỉ `ENV`/`ARG` | ✅ commit `2821dfa` |
+| Secret lúc build: `RUN --mount=type=secret` (tmpfs, không thành layer) | ✅ kiểm chứng 5 điểm |
+| Giới hạn tài nguyên: `deploy.resources.limits` · `-XX:MaxRAMPercentage` · `restart:` · xoay vòng log | ✅ MySQL 380MB → **156.3MB** |
+| Registry: `tag`/`push`/`pull` · namespace · `:latest` là bẫy · digest · cross-repo mount | ✅ 148.3MB nén / 462MB giải nén |
+| `buildx --platform` | ❌ chưa cần (máy + `t3.micro` đều amd64) |
+| **Deploy EC2** | 🔴 **hoãn** — tài khoản AWS hết free tier, tín dụng $0 |
+
+> 🔴 **Chặn:** AWS đổi Free Tier từ 15/07/2025. Tài khoản hiện tại (mở ~11/2025) **chưa bao giờ**
+> có 750 giờ/tháng, và tín dụng = **$0** → bật EC2 là tính tiền thật.
+> Học viên sẽ đăng ký tài khoản mới rồi triển khai sau.
+
+### BUỔI 5 — Đưa lên AWS 🔵 KẾ TIẾP
+
+Pull image private từ server (access token read-only vs ECR) · giải bài toán 960MB không vừa 1GB
+(swap / hạ limit) · deploy EC2 · `buildx --platform` nếu chọn ARM
 
 **Bản ghi buổi học:**
 - 📄 [docs/session-2026-10-19.md](docs/session-2026-10-19.md) — buổi 2 + 3 trên dự án thật, Q1–Q23, **5 lần mentor sai**
+- 📄 [docs/session-2026-12-07.md](docs/session-2026-12-07.md) — buổi 4, Q24–Q45, **4 lần mentor sai**, phát hiện `password: admin` trong image public
 
 ---
 

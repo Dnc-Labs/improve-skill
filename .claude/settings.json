@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "ClaudeInChromeDomain(console.aws.amazon.com)",
+      "ClaudeInChromeDomain(us-east-1.console.aws.amazon.com)"
+    ]
+  }
+}

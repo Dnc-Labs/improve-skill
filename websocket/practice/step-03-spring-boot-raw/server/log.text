@@ -1,0 +1,120 @@
+2026-12-11T10:33:03.253+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=d3b942a2-ea30-4306-9e2d-f0a5d2610e78
+2026-12-11T10:33:03.254+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=187e9259-95d7-4933-ac0b-79e64665ed8c
+2026-12-11T10:33:03.254+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=ef784075-7ee8-4964-9047-c9b1d6456e1c
+2026-12-11T10:33:03.253+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=e0a97b3b-ab2d-4e12-9f05-4c9c8cfec210
+2026-12-11T10:33:03.254+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=f498260d-7ea1-425f-99b0-42d70f384eb9
+2026-12-11T10:33:03.254+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=046bf57a-b687-46bb-9307-d1a0723274fc
+2026-12-11T10:33:03.254+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=03913b90-e84e-463c-ac96-eb6325499127
+2026-12-11T10:33:03.253+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=fca06554-5f50-4c46-bb4a-3553fb385d90
+2026-12-11T10:33:03.253+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=b7c45e72-cccf-4a06-8a93-205084aa2875
+2026-12-11T10:33:03.253+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=0f92daea-9d68-4cd0-a8ee-aabb12f64754
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 10
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 9
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 7
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:03.255+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 8
+2026-12-11T10:33:07.262+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=f498260d-7ea1-425f-99b0-42d70f384eb9 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.262+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=046bf57a-b687-46bb-9307-d1a0723274fc status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.263+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=b7c45e72-cccf-4a06-8a93-205084aa2875 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.262+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=d3b942a2-ea30-4306-9e2d-f0a5d2610e78 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.263+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 6
+2026-12-11T10:33:07.263+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 6
+2026-12-11T10:33:07.263+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 6
+2026-12-11T10:33:07.264+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 6
+2026-12-11T10:33:07.268+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=03913b90-e84e-463c-ac96-eb6325499127 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.269+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 5
+2026-12-11T10:33:07.274+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=0f92daea-9d68-4cd0-a8ee-aabb12f64754 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.275+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 4
+2026-12-11T10:33:07.290+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=187e9259-95d7-4933-ac0b-79e64665ed8c status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.290+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=ef784075-7ee8-4964-9047-c9b1d6456e1c status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.290+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 2
+2026-12-11T10:33:07.290+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 2
+2026-12-11T10:33:07.293+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=fca06554-5f50-4c46-bb4a-3553fb385d90 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.294+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 1
+2026-12-11T10:33:07.306+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=e0a97b3b-ab2d-4e12-9f05-4c9c8cfec210 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:07.306+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 0
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=05a6137d-2ead-43b8-92e5-ac24fc61c95f
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=59f931e3-abd1-4d8e-93ff-d38ef36cad3b
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 1
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 2
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=4138ab53-b95a-4290-911c-dd92866840e4
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 3
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=230938e4-aefd-4ef8-803a-208641681663
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=b9f87456-ab04-42a2-b1ae-fef247523b4b
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 4
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 5
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=590ac3b5-c33f-4b00-9ac0-db72c1f2ed68
+2026-12-11T10:33:19.578+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:19.579+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=7a1ed7c4-07db-46a4-839c-58b45e4c7fed
+2026-12-11T10:33:19.579+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 7
+2026-12-11T10:33:19.579+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=7102d443-4236-4f11-883f-6f8d2d925221
+2026-12-11T10:33:19.579+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=50bece73-95f6-4475-ba8d-9da7780fec6c
+2026-12-11T10:33:19.579+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 8
+2026-12-11T10:33:19.580+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 9
+2026-12-11T10:33:19.580+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=ac752c33-dad6-4b53-8629-ae2d29854432
+2026-12-11T10:33:19.580+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 10
+2026-12-11T10:33:23.595+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=05a6137d-2ead-43b8-92e5-ac24fc61c95f status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.595+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 9
+2026-12-11T10:33:23.597+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=b9f87456-ab04-42a2-b1ae-fef247523b4b status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.597+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 8
+2026-12-11T10:33:23.609+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=590ac3b5-c33f-4b00-9ac0-db72c1f2ed68 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.609+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 7
+2026-12-11T10:33:23.610+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=59f931e3-abd1-4d8e-93ff-d38ef36cad3b status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.610+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 6
+2026-12-11T10:33:23.624+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=4138ab53-b95a-4290-911c-dd92866840e4 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.624+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=230938e4-aefd-4ef8-803a-208641681663 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.624+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 3
+2026-12-11T10:33:23.624+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=7a1ed7c4-07db-46a4-839c-58b45e4c7fed status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.624+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 3
+2026-12-11T10:33:23.625+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 3
+2026-12-11T10:33:23.639+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=ac752c33-dad6-4b53-8629-ae2d29854432 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.639+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=50bece73-95f6-4475-ba8d-9da7780fec6c status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.639+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 1
+2026-12-11T10:33:23.639+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 1
+2026-12-11T10:33:23.641+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=7102d443-4236-4f11-883f-6f8d2d925221 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:23.641+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 0
+2026-12-11T10:33:36.360+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=e2f92d1b-a9f8-4527-a892-acde1cd6af01
+2026-12-11T10:33:36.360+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=f3225467-b67a-4463-8b2e-50030bf8c1aa
+2026-12-11T10:33:36.360+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=77904eec-3aa7-4f02-a480-778281f7e0ed
+2026-12-11T10:33:36.360+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 1
+2026-12-11T10:33:36.360+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 2
+2026-12-11T10:33:36.360+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 3
+2026-12-11T10:33:36.361+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=ad9c0c3d-a6f7-4eb6-a0d1-e60187f00cbc
+2026-12-11T10:33:36.361+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 4
+2026-12-11T10:33:36.361+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=5f3c6239-976d-4a18-90b1-0dfa79921f33
+2026-12-11T10:33:36.361+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 5
+2026-12-11T10:33:36.361+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=600eb08b-f0c5-44b8-a779-d1cfa88c96b0
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=abfe4408-848c-4d76-bd47-2d2a5aa9bcad
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 6
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 7
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=2ebab410-b112-4f3b-881b-94e76e653f64
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 8
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=3c1536ac-8c77-4395-8061-8af0bc714e5d
+2026-12-11T10:33:36.362+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 9
+2026-12-11T10:33:36.363+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [OPEN]  id=b904c51c-76e1-42f5-b8f9-989ce6cee0a9
+2026-12-11T10:33:36.363+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [OPEN] total : 10
+2026-12-11T10:33:40.379+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=f3225467-b67a-4463-8b2e-50030bf8c1aa status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.379+07:00  INFO 27132 --- [ws-server] [io-8080-exec-10] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 8
+2026-12-11T10:33:40.379+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=e2f92d1b-a9f8-4527-a892-acde1cd6af01 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.380+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-4] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 8
+2026-12-11T10:33:40.394+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=77904eec-3aa7-4f02-a480-778281f7e0ed status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.395+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-6] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 7
+2026-12-11T10:33:40.397+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=ad9c0c3d-a6f7-4eb6-a0d1-e60187f00cbc status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.397+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-8] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 6
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=5f3c6239-976d-4a18-90b1-0dfa79921f33 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-2] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 5
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=abfe4408-848c-4d76-bd47-2d2a5aa9bcad status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-3] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 3
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=3c1536ac-8c77-4395-8061-8af0bc714e5d status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-1] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 2
+2026-12-11T10:33:40.410+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=600eb08b-f0c5-44b8-a779-d1cfa88c96b0 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.411+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-7] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 2
+2026-12-11T10:33:40.425+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=b904c51c-76e1-42f5-b8f9-989ce6cee0a9 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.425+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [CLOSE] id=2ebab410-b112-4f3b-881b-94e76e653f64 status=CloseStatus[code=1000, reason=done]
+2026-12-11T10:33:40.425+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-5] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 0
+2026-12-11T10:33:40.425+07:00  INFO 27132 --- [ws-server] [nio-8080-exec-9] i.skill.ws_server.configs.EchoHandler    : [CLOSE] total: 0

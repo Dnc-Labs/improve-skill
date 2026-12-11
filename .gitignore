@@ -33,3 +33,6 @@ docker/practice/**/perftest/
 # (github.com/Dnc-Labs/my-project). Khong nhung vao repo hoc nay;
 # moi thay doi Docker cua no duoc commit trong chinh repo do.
 docker/practice/step-07-spring-boot/real_project/
+
+# Cau hinh IDE (IntelliJ) — rieng tung may
+.idea/

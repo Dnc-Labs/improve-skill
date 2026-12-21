@@ -36,3 +36,6 @@ docker/practice/step-07-spring-boot/real_project/
 
 # Cau hinh IDE (IntelliJ) — rieng tung may
 .idea/
+
+# Build output Maven (sinh lai duoc bang mvn package)
+target/

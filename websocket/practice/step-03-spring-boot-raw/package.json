@@ -1,0 +1,16 @@
+{
+  "name": "step-03-spring-boot-raw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hb.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@stomp/stompjs": "^7.5.0"
+  }
+}
